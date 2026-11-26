@@ -52,7 +52,7 @@ For details see here: [z-beac0n - Open Adversary Simulation Toolkit](https://git
 
 # Z-Labs BOFs collection
 
-In addition to `bof-launcher` and `z-beac0n` projects, we maintain growing collection of our BOFs in this repository. Main differentiator of these BOFs is that they are implemented in `Zig` programming language. This, among other advantages like (modern language syntax, access to rich std library), brings the capability to implement truly cross-platform BOFs. 
+In addition to `bof-launcher`, `z-beac0n` and `bof` command line tool, we maintain growing collection of our BOFs in this repository. Main differentiator of these BOFs is that they are implemented in `Zig` programming language. This, among other advantages like (modern language syntax, access to rich std library), brings the capability to implement truly cross-platform BOFs. 
 
 We have two types of BOFs here:
 
