@@ -7,10 +7,15 @@ We follow DIY (do-it-yourself) philosophy when preparing C2 solution for a given
 
 The building blocks of the toolkit:
 
-- [BOF0 implementation (z-beac0n)](#implant-internals)
+- custom implemented `BOF0` OR already provided example ([z-beac0n core BOF`](https://github.com/The-Z-Labs/bof-launcher/blob/main/bofs/src/z-beac0n-core.zig))
+- API-style BOF for providing communication with a C2 server OR already provided example ([C2channelHTTPS BOF`](https://github.com/The-Z-Labs/bof-launcher/blob/main/bofs/src/C2channelHTTPS.zig))
 - [backend components](#backend-components)
 - [bof-launcher library](#bof-launcher-library)
 - [Z-Labs BOFs collection](https://github.com/The-Z-Labs/bof-launcher/tree/main/bofs)
+
+An example of fully working stage0 implant implementation:
+
+- [Reference implant implementation (z-beac0n)](#implant-internals)
 
 ## Architecture
 
