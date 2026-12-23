@@ -47,26 +47,26 @@ BOFs developed and maintained by Z-Labs.
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [tcpScanner](bofs/src/tcpScanner.zig)  | TCP connect() port scanner  | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `tcpScanner 4.3.2.1-255:22,80` |
-| [udpScanner](bofs/src/udpScanner.zig) | UDP port sweeper | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `udpScanner 4.3.2.1-255:5000-5010` |
+| [tcpScanner](src/tcpScanner.zig)  | TCP connect() port scanner  | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `tcpScanner 4.3.2.1-255:22,80` |
+| [udpScanner](src/udpScanner.zig) | UDP port sweeper | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `udpScanner 4.3.2.1-255:5000-5010` |
 
 ### Context elevation: Elevation-BOF
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [dirtypipe](bofs/src/dirtypipe.zig) | Exploit for 'dirtypipe' vulnerability (CVE-2022-0847) implemented as a BOF | `Linux x86/x86_64/ARMv6+/AArch64` | `dirtypipe /etc/shadow 913 "backdoor:xxx:10123::::::"` 
+| [dirtypipe](src/dirtypipe.zig) | Exploit for 'dirtypipe' vulnerability (CVE-2022-0847) implemented as a BOF | `Linux x86/x86_64/ARMv6+/AArch64` | `dirtypipe /etc/shadow 913 "backdoor:xxx:10123::::::"` 
 
 ### Process injection: Injection-BOF
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [processInjectionSrdi](bofs/src/wProcessInjectionSrdi.zig) | This BOF can inject any other BOF to any running process | `Windows x86/x86_64` | `cli4bofs inject file:abs_path_to_bof -i:<pid>` |
+| [processInjectionSrdi](src/wProcessInjectionSrdi.zig) | This BOF can inject any other BOF to any running process | `Windows x86/x86_64` | `cli4bofs inject file:abs_path_to_bof -i:<pid>` |
 
 ### Text processing: TEXT-BOF
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [grep](bofs/src/grep.zig) | Print lines that match patterns | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `grep root /etc/passwd` |
+| [grep](src/grep.zig) | Print lines that match patterns | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `grep root /etc/passwd` |
 
 <br>
 
@@ -76,17 +76,17 @@ BOFs developed and maintained by Z-Labs.
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [z-beac0n core](bofs/src/z-beac0n-core.zig) | Special purpose BOF so called `BOF zero`, it operates as standalone implant, manages other loaded BOFs; capable of executing other BOFs | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `z-beac0n` |
+| [z-beac0n core](src/z-beac0n-core.zig) | Special purpose BOF so called `BOF zero`, it operates as standalone implant, manages other loaded BOFs; capable of executing other BOFs | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `z-beac0n` |
 
 
 ### Implant C2 channel: C2-BOF
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [C2channelHTTPS](bofs/src/C2channelHTTPS.zig) | Special purpose API-style BOF providing HTTPS C2 communication channel | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `-` |
+| [C2channelHTTPS](src/C2channelHTTPS.zig) | Special purpose API-style BOF providing HTTPS C2 communication channel | `Linux x86/x86_64/ARMv6+/AArch64`; `Windows x86/x86_64` | `-` |
 
 ### Implant misc APIs: API-BOF
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [kmodLoader](bofs/src/kmodLoader.zig) | API-style BOF; load/unload kernel module directly from memory (root privileges required) | `Linux x86/x86_64/ARMv6+/AArch64` | see docs |
+| [kmodLoader](src/kmodLoader.zig) | API-style BOF; load/unload kernel module directly from memory (root privileges required) | `Linux x86/x86_64/ARMv6+/AArch64` | see docs |
