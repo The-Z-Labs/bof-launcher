@@ -7,7 +7,7 @@ We follow DIY (do-it-yourself) philosophy when preparing C2 solution for a given
 
 The building blocks of the toolkit:
 
-- [z-beac0n implant](#implant-internals)
+- [BOF0 implementation (z-beac0n)](#implant-internals)
 - [backend components](#backend-components)
 - [bof-launcher library](#bof-launcher-library)
 - [Z-Labs BOFs collection](https://github.com/The-Z-Labs/bof-launcher/tree/main/bofs)
