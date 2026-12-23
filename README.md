@@ -71,7 +71,7 @@ We have two types of BOFs here:
 
 <br>
 
-2. Special purposes BOFs, that serve specifically as a buliding blocks for our `z-beac0n` implant.<br>
+2. Special purposes BOFs, that serve as a building blocks for custom implant crafting.<br>
 
 | Category  | Description | BOFs list | Documentation |
 | --------- | ----------- | --------- | ------------- |
