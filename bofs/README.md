@@ -13,7 +13,7 @@ BOFs developed and maintained by Z-Labs.
 
 | BOF name  | Description | Supported platforms | Usage examples
 | ------------- | ---------------------------------------------------- | --------------------------- | ------------------ |
-| [lskmod](bofs/src/lskmod.zig) | list currently loaded kernel modules | `Linux x86/x86_64/ARMv6+/AArch64` | `lskmod` |
+| [lskmod](src/lskmod.zig) | list currently loaded kernel modules | `Linux x86/x86_64/ARMv6+/AArch64` | `lskmod` |
 | [hostname](bofs/src/coreutils/hostname.zig) | show the system's host name | `Linux x86/x86_64/ARMv6+/AArch64` | `hostname` |
 | [hostid](bofs/src/coreutils/hostid.zig) | print the numeric identifier for the current host | `Linux x86/x86_64/ARMv6+/AArch64` | `hostid` |
 | [id](bofs/src/coreutils/id.zig) | print real and effective user and group IDs | `Linux x86/x86_64/ARMv6+/AArch64` | `id www-data` |
