@@ -1,4 +1,4 @@
-# z-beac0n - Open Adversary Simulation Toolkit
+# Open Adversary Simulation Toolkit / z-beac0n
 
 We follow DIY (do-it-yourself) philosophy when preparing C2 solution for a given mission objectives (i.e. red team exercise / adversary simulation engagement). Therefore we provide an open and flexible architectural solution together with reusable building blocks that can be quickly tailored to a given scenario.
 
