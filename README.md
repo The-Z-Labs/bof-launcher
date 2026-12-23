@@ -7,7 +7,7 @@ We at [Z-Labs](https://z-labs.eu) saw a big potential in BOFs and decided to ext
 The repository provides:
 
 1. [bof-launcher](#bof-launcher-library) - programming library for BOFs in-memory management (loading, keeping track of loaded BOFs, execution, masking).
-2. [z-beac0n](#z-beac0n) -  a custom-written stage-1 (aka pre-C2) reference implant showcasing philosophy behind the [Open Adversary Simulation Toolkit](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant).
+2. [z-beac0n](#z-beac0n) -  a custom-written stage-1 (aka pre-C2) reference implant implementation showcasing philosophy behind the [Open Adversary Simulation Toolkit](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant).
 3. [Z-Labs BOFs collection](#z-Labs-bofs-collection) - growing collection of OS-specific and cross-platform BOFs for usage during a red team engagements.
 4. ['bof' command line tool](examples/cli4bofs) - a swiss army knife tool for running, injecting and organizing your BOFs collection.
 
