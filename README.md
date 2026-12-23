@@ -43,7 +43,7 @@ Library features:
 
 # z-beac0n
 
-Reference stage0 (pre-C2) implant implementation showcasing philosophy behind the [Open Adversary Simulation Toolkit](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant). The fleet of `z-beac0n` implants can be controlled via REST API or manually via nice TUI:
+Reference stage0 (pre-C2) implant implementation showcasing philosophy behind the [Open Adversary Simulation Toolkit](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant). The fleet of `z-beac0n` implants can be controlled via REST API or manually via TUI:
 
 
 ![z-beac0n in action](https://github.com/The-Z-Labs/bof-launcher/blob/main/bin/ops.gif)
